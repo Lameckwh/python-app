@@ -13,6 +13,6 @@ def run(server_class=HTTPServer, handler_class=HelloHandler, port=8000):
     httpd = server_class(server_address, handler_class)
     print(f'Serving on port {port}...')
     httpd.serve_forever()
-shoo
+    
 if __name__ == "__main__":
     run()
